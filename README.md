@@ -3,13 +3,4 @@
 [![Gallade](https://img.pokemondb.net/sprites/black-white/anim/normal/gallade.gif)](https://pokemondb.net/pokedex/gallade)
 [![Volcarona](https://img.pokemondb.net/sprites/black-white/anim/normal/volcarona.gif)](https://pokemondb.net/pokedex/volcarona)
 [![Milotic](https://img.pokemondb.net/sprites/black-white/anim/shiny/milotic-f.gif)](https://pokemondb.net/pokedex/milotic)
-
-
-[![Groudon](https://img.pokemondb.net/sprites/black-white/anim/normal/groudon.gif)](https://pokemondb.net/pokedex/groudon)
-[![Rayquaza](https://img.pokemondb.net/sprites/black-white/anim/normal/rayquaza.gif)](https://pokemondb.net/pokedex/rayquaza)
-[![Kyogre](https://img.pokemondb.net/sprites/black-white/anim/normal/kyogre.gif)](https://pokemondb.net/pokedex/kyogre)
-[![Dialga](https://img.pokemondb.net/sprites/black-white/anim/normal/dialga.gif)](https://pokemondb.net/pokedex/dialga)
-[![Giratina](https://img.pokemondb.net/sprites/black-white/anim/normal/giratina.gif)](https://pokemondb.net/pokedex/giratina)
-[![Palkia](https://img.pokemondb.net/sprites/black-white/anim/normal/palkia.gif)](https://pokemondb.net/pokedex/palkia)
-[![Zekrom](https://img.pokemondb.net/sprites/black-white/anim/normal/zekrom.gif)](https://pokemondb.net/pokedex/zekrom)
-[![Reshiram](https://img.pokemondb.net/sprites/black-white/anim/normal/reshiram.gif)](https://pokemondb.net/pokedex/reshiram)
+[![Lugia](https://img.pokemondb.net/sprites/black-white/anim/normal/lugia.gif)](https://pokemondb.net/pokedex/lugia)
