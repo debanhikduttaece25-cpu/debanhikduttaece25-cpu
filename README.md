@@ -4,3 +4,4 @@
 [![Volcarona](https://img.pokemondb.net/sprites/black-white/anim/normal/volcarona.gif)](https://pokemondb.net/pokedex/volcarona)
 [![Milotic](https://img.pokemondb.net/sprites/black-white/anim/shiny/milotic-f.gif)](https://pokemondb.net/pokedex/milotic)
 [![Lugia](https://img.pokemondb.net/sprites/black-white/anim/normal/lugia.gif)](https://pokemondb.net/pokedex/lugia)
+[![Blaziken](https://img.pokemondb.net/sprites/black-white/anim/shiny/blaziken.gif)](https://pokemondb.net/pokedex/blaziken)
